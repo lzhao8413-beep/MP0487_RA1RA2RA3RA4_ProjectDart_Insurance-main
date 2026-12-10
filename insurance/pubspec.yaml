@@ -1,0 +1,13 @@
+name: insurance
+description: A command-line insurance management system for handling policies, claims, and tasks.
+version: 1.0.0
+repository: https://github.com/my_org/insurance_management
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
