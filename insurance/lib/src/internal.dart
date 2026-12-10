@@ -43,7 +43,7 @@ class Claim {
 
   @override
   String toString() =>
-      'Claim #$id | Policy #$policyId | Amount: \$$claimAmount | Status: $description | Filed: ${filedDate.toString().split(' ')[0]}';
+      'Claim #$id | Policy #$policyId | Amount: \$$claimAmount | Status: $status | Filed: ${filedDate.toString().split(' ')[0]}';
 }
 
 /// Represents a Task in the insurance workflow
